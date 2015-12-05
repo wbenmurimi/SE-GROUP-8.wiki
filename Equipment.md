@@ -28,6 +28,7 @@ If any of the fields is left empty, the details will not be saved but rather an 
 ***
 
 **## View Equipment **
+
 1. The User logs into the system
 1. Click on the inventory tab on the menu on the left.
 1. Select View equipment option
@@ -36,15 +37,17 @@ If any of the fields is left empty, the details will not be saved but rather an 
 ***
 
 **## Edit Equipment **
+
+
 1. The User logs into the system
-2. Click on the inventory tab on the menu on the left.
-3. Select View equipment option.
-4. A table with the equipment details appears with an Edit button besides every Equipment.
-5. Click on the Edit button
-6. A form with all the details about the equipment appears. 
-7. Change the details that you need to make changes
-8. Click on Save button to save the changes.
-9. A success or fail message appears at the status bar
+1. Click on the inventory tab on the menu on the left.
+1. Select View equipment option.
+1. A table with the equipment details appears with an Edit button besides every Equipment.
+1. Click on the Edit button
+1. A form with all the details about the equipment appears. 
+1. Change the details that you need to make changes
+1. Click on Save button to save the changes.
+1. A success or fail message appears at the status bar
  
 
 ***
