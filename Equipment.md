@@ -3,7 +3,7 @@ This wiki describes the process/steps of adding, viewing, editing and deleting a
 
 ***
 
-**## Add Equipment **
+****## Add Equipment ****
 
 1. The User logs into the system
 1. Click on the inventory tab on the menu on the left.
@@ -27,7 +27,7 @@ If any of the fields is left empty, the details will not be saved but rather an 
 
 ***
 
-**## View Equipment **
+****## View Equipment ****
 
 1. The User logs into the system
 1. Click on the inventory tab on the menu on the left.
@@ -36,7 +36,7 @@ If any of the fields is left empty, the details will not be saved but rather an 
  
 ***
 
-**## Edit Equipment **
+****## Edit Equipment ****
 
 
 1. The User logs into the system
@@ -52,7 +52,7 @@ If any of the fields is left empty, the details will not be saved but rather an 
 
 ***
 
-**## Delete Equipment **
+****## Delete Equipment ****
 
 1. The User logs into the system
 
