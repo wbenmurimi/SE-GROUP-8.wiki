@@ -1,4 +1,5 @@
 # MANUFACTURER This wiki describes the process/steps of adding, viewing, editing and deleting a manufacturer in the inventory management system.
+
 ________________________________________
 
 *## Add Manufacturers *
@@ -13,6 +14,7 @@ They include;
 •	Manufacturer address 
 
 1.	Click on the add button to add the new Manufacturer to the list in the database. 
+
 ________________________________________
 
 *## View Manufacturer*
@@ -20,6 +22,7 @@ ________________________________________
 2.	Clicks on the Manufacturer button on the side bar on the left.
 3.	Select View under the Manufacturers option
 4.	A table with all the details of the manufacturers in the database appears.
+
 ________________________________________
 
 *## Edit Manufacturer*
@@ -31,6 +34,7 @@ ________________________________________
 6.	A form with all the details about the Manufacturer appears.
 7.	Changes can be made to the form and then 
 8.	The changes can then be saved to the database.
+
 ________________________________________
 
 *## Delete Manufacturers*
