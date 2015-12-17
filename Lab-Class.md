@@ -9,8 +9,6 @@ This wiki describes the process/steps of adding, viewing, editing and deleting a
 - Fill in the details for adding a lab. it includes;
 * Lab Number
 * Lab Name
-***
-
 - Click on add Lab to add the lab in the database.
 If any of the fields is left empty, the details will not be saved but rather an error will appear at the status bar on top of the page.
 
@@ -21,6 +19,7 @@ If any of the fields is left empty, the details will not be saved but rather an 
 - On the menu on the left hand side the user clicks on the Lab tab
 - Lab tab has under it View Lab. View Lab would be clicked 
 - A table with all the properties of all labs appears.
+
 ***
 
 ****## Edit Lab****
@@ -33,6 +32,7 @@ If any of the fields is left empty, the details will not be saved but rather an 
 - Change the details that you need to make changes to
 - Click on Save button to save the changes.
 - A success or fail message appears at the status bar
+
 ***
 
 ****## Delete Equipment ****
@@ -42,4 +42,5 @@ If any of the fields is left empty, the details will not be saved but rather an 
 4. A table with all lab details appears with a Delete button beside every Lab.
 5. Click on the Delete button
 9. A success or fail message appears at the status bar
+
 ***
