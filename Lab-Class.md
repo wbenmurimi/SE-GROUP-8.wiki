@@ -35,12 +35,22 @@ If any of the fields is left empty, the details will not be saved but rather an 
 
 ***
 
-****## Delete Equipment ****
-1. The User logs into the system
-2. Click on the Lab tab on the menu to the left.
-3. Select view labs option.
-4. A table with all lab details appears with a Delete button beside every Lab.
-5. Click on the Delete button
-9. A success or fail message appears at the status bar
+****## Delete Lab****
+- The User logs into the system
+- Click on the Lab tab on the menu to the left.
+- Select view labs option.
+- A table with all lab details appears with a Delete button beside every Lab.
+- Click on the Delete button
+- A success or fail message appears at the status bar
+
+***
+
+****## Search Lab****
+- The User logs into the system
+- Click on the Lab tab on the menu to the left.
+- Select view labs option.
+- A search tab on top of the table allows user to search.
+- Click on it and search for specific lab
+- successful search will produce results.
 
 ***
